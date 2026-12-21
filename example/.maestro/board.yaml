@@ -1,0 +1,16 @@
+# The parts that work without a second person. A real session needs two iPhones: see the README.
+appId: com.amir9eng.expogroupactivities.example
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "Pick someone to draw with"
+    timeout: 60000
+- swipe:
+    start: "30%, 35%"
+    end: "70%, 50%"
+- takeScreenshot: board-drawn
+- tapOn: "Clear"
+- assertVisible: "Share with SharePlay"
+- tapOn: "Share with SharePlay"
+- waitForAnimationToEnd
+- takeScreenshot: board-shared
