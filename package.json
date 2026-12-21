@@ -1,0 +1,67 @@
+{
+  "name": "expo-group-activities",
+  "version": "0.1.0",
+  "description": "Apple SharePlay (Group Activities) for Expo and React Native: start shared sessions over FaceTime or Messages, and send messages between everyone in real time.",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "build": "node internal/module_scripts/build.js",
+    "clean": "node internal/module_scripts/clean.js",
+    "lint": "eslint src/",
+    "test": "node internal/module_scripts/test.js",
+    "prepare": "node internal/module_scripts/prepare.js",
+    "open:ios": "node internal/module_scripts/open-ios.js",
+    "open:android": "node internal/module_scripts/open-android.js"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "expo-module",
+    "shareplay",
+    "group-activities",
+    "facetime",
+    "multiplayer",
+    "realtime",
+    "collaboration",
+    "ios",
+    "swift"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Amir9eng/expo-group-activities.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Amir9eng/expo-group-activities/issues"
+  },
+  "author": "amirmukhtar (https://github.com/Amir9eng)",
+  "license": "MIT",
+  "homepage": "https://github.com/Amir9eng/expo-group-activities#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@react-native/jest-preset": "0.88.2",
+    "@types/jest": "^30.0.0",
+    "@types/react": "~19.3.0",
+    "babel-preset-expo": "~58.0.22",
+    "eslint": "~9.39.4",
+    "eslint-config-universe": "^16.1.2",
+    "expo": "^58.0.21",
+    "jest": "^30.0.0",
+    "jest-expo": "~58.0.13",
+    "prettier": "^3.0.0",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "typescript": "~6.0.3"
+  },
+  "jest": {
+    "preset": "jest-expo",
+    "roots": [
+      "<rootDir>/src"
+    ]
+  },
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}
