@@ -1,0 +1,14 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "expo-group-activities": [
+        "../src/index.ts"
+      ],
+      "expo-group-activities/*": [
+        "../src/*"
+      ]
+    }
+  }
+}
